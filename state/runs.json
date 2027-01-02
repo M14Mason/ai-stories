@@ -2,6 +2,15 @@
   "runs": [
     {
       "kind": "build",
+      "at": "2027-01-02T16:52:51+00:00",
+      "ok": false,
+      "summary": "Setup not finished",
+      "errors": [
+        "Add your Claude API key in the dashboard Setup tab"
+      ]
+    },
+    {
+      "kind": "build",
       "at": "2027-01-01T18:07:06+00:00",
       "ok": false,
       "summary": "Setup not finished",
